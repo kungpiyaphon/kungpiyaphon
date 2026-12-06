@@ -90,7 +90,7 @@ inventory, recognition badges, plus Microsoft 365 and LINE OA integrations.
 
 [![Website](https://img.shields.io/badge/eds.co.th-0B1220?style=for-the-badge&logo=googlechrome&logoColor=2AD4AE)](https://eds.co.th)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=2AD4AE)](https://www.linkedin.com/in/piyaphon-waharak/)
-[![Fastwork](https://img.shields.io/badge/Fastwork-0B1220?style=for-the-badge&logo=upwork&logoColor=2AD4AE)](https://fastwork.co/user/kungpyp)
+[![Fastwork](https://img.shields.io/badge/Fastwork-0B1220?style=for-the-badge&logo=upwork&logoColor=2AD4AE)](https://fastwork.com/user/kungpiyaphon)
 [![Email](https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=2AD4AE)](mailto:piyaphon.wah@gmail.com)
 
 <sub>Systems that someone depends on every day — that's the bar.</sub>
