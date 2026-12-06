@@ -30,10 +30,10 @@ deployment, handover: one person, end to end.
 
 ```ts
 const kung = {
-  role:      "Full-stack developer / system architect",
-  focus:     ["internal tools", "LINE LIFF mini apps", "dashboards", "legacy rescue"],
-  stack:     ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker", "LINE LIFF"],
-  principle: "understand the business process, then model the data, then write the UI",
+  role: "full-stack dev / system architect",
+  focus: ["internal tools", "LINE LIFF", "dashboards", "legacy"],
+  stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
+  principle: "business process → data model → UI",
 } as const;
 ```
 
